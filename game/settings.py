@@ -1,0 +1,8 @@
+# Configuração geral do game
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+
+FPS = 60
+TILE_SIZE = 32
+
+WINDOW_TITLE = "MEU RPG 2D - FASE 1 : MOVIMENTO"
